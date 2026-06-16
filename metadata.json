@@ -1,0 +1,6 @@
+{
+  "name": "AirBridge",
+  "description": "Seamless file sharing from Android directly to iPhones via local Wi-Fi without requiring any iOS app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
